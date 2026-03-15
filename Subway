@@ -1,0 +1,1 @@
+./scripts/transfer_to_new_repo.sh https://github.com/<your-username>/<your-repo>.git main
